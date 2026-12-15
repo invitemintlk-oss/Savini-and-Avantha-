@@ -196,9 +196,10 @@ button { font: inherit; cursor: pointer; }
 }
 .logo {
   grid-column: 1 / -1; justify-self: center; line-height: 1;
-  font-family: var(--f-script); color: var(--olive); font-size: 2.4rem;
+  font-family: var(--f-head); font-weight: 500; color: var(--olive); font-size: 1.9rem;
+  letter-spacing: 0.12em;
 }
-.logo .amp { font-size: 0.8em; vertical-align: 0.04em; margin: 0; }
+.logo .amp { font-family: var(--f-body); font-style: italic; font-weight: 400; color: var(--gold); font-size: 0.85em; vertical-align: 0.02em; margin: 0 0.12em 0 0; letter-spacing: 0; }
 .top-nav { display: none; justify-content: center; gap: 1.75rem; }
 .top-nav a {
   text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.78rem; font-weight: 500;

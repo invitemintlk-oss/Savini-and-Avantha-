@@ -24,7 +24,7 @@ export const wedding = {
   ],
 
   venue: {
-    hotel: "The Kingsbury",
+    hotel: "The Kingsbury Hotel",
     name: "The Balmoral Banquet",
     area: "The Kingsbury, Colombo",
     address: "The Kingsbury Hotel, 48 Janadhipathi Mawatha, Colombo 01",
@@ -33,7 +33,7 @@ export const wedding = {
 
   // Order of the day, shown as cards in the Details section
   events: [
-    { title: "Arrival & Welcome", time: "9:00 AM", icon: "pin", note: "The Balmoral Banquet, The Kingsbury" },
+    { title: "Arrival & Welcome", time: "9:00 AM", icon: "pin", note: "The Balmoral Banquet" },
     { title: "Poruwa Ceremony", time: "9:10 AM", icon: "rings", note: "The traditional Poruwa ceremony" },
     { title: "Going Away", time: "3:00 PM", icon: "heart", note: "Bid farewell to the newlyweds" },
   ],
